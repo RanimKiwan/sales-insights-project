@@ -1,0 +1,9 @@
+OrderID,Customer,Country,Product,Quantity,UnitPrice,OrderDate
+1001,Sara,Jordan,Notebook,2,4.5,2025-09-01
+1002,Omar,Lebanon,Pencil,5,1.2,2025-09-02
+1003,Hana,Syria,Eraser,3,0.8,2025-09-03
+1004,Maya,Jordan,Notebook,1,4.5,2025-09-05
+1005,Nour,Iraq,Ruler,4,2.0,2025-09-06
+1006,Ali,Lebanon,Pencil,10,1.1,2025-09-10
+1007,Samir,Syria,Notebook,2,5.0,2025-09-11
+1008,Jana,Iraq,Pencil,7,1.0,2025-09-12
